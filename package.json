@@ -1,0 +1,15 @@
+{
+  "name": "asal",
+  "version": "0.1.0",
+  "description": "Brings back non-English text that AI coding tools and scripts have damaged: Ã¼, ????, � and 鐢ㄦ埛. Uses the older version in git, so it does not guess.",
+  "type": "module",
+  "bin": { "asal": "src/cli.js" },
+  "exports": "./src/repair.js",
+  "files": ["src"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/asal.test.js" },
+  "repository": { "type": "git", "url": "git+https://github.com/naimatullah32/asal.git" },
+  "keywords": ["mojibake", "encoding", "utf-8", "unicode", "i18n", "git-hook", "pre-commit", "claude-code", "codex", "cursor", "cli"],
+  "author": "Niamat Ullah",
+  "license": "MIT"
+}

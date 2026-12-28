@@ -1,0 +1,5 @@
+# These show damaged text on purpose
+README.md
+test/
+package.json
+src/repair.js
